@@ -1,0 +1,16 @@
+{
+  "sellerkey_apps": [
+    {
+      "label": "ชื่อ app",
+      "sellerkey": "",
+      "role_ids": [111111111111111, 11111111111111111]
+    },
+
+    {
+      "label": "ชื่อ app2",
+      "sellerkey": "",
+      "role_ids": [1111111111111111111]
+    }
+    
+  ]
+}
